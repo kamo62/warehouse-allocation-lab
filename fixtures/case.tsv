@@ -1,0 +1,8 @@
+# Tab-separated offline case.
+lot LOT-A 8 2 2027-01-10
+lot LOT-B 5 0 2026-12-15
+correction LOT-B -1 INV-COR-01
+order SO-101 4 2026-12-20
+order SO-102 3 2026-12-20
+order SO-103 4 2026-12-20
+picked SO-101 LOT-A 2

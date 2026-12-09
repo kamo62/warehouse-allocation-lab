@@ -1,0 +1,182 @@
+{
+  "_fixture_boundary": {
+    "envelope": "illustrative teaching wrapper; not an Odoo field",
+    "synthetic_values": true,
+    "documented_fields": [
+      "product_id",
+      "location_id",
+      "lot_id",
+      "quantity",
+      "reserved_quantity",
+      "inventory_quantity",
+      "expiration_date",
+      "product_uom_qty",
+      "location_dest_id",
+      "move_line_ids",
+      "move_id",
+      "picked"
+    ],
+    "illustrative_fields": [
+      "correctionReference",
+      "neededBy",
+      "pinnedOrder",
+      "allocationResult"
+    ]
+  },
+  "request": {
+    "url": "/json/2/stock.quant/search_read",
+    "body": {
+      "domain": [
+        [
+          "location_id.usage",
+          "=",
+          "internal"
+        ]
+      ],
+      "fields": [
+        "id",
+        "product_id",
+        "location_id",
+        "lot_id",
+        "quantity",
+        "reserved_quantity",
+        "inventory_quantity"
+      ],
+      "limit": 20
+    }
+  },
+  "synthetic_records": {
+    "stock.quant": [
+      {
+        "id": 201,
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "location_id": [
+          8,
+          "WH/Stock"
+        ],
+        "lot_id": [
+          301,
+          "LOT-A"
+        ],
+        "quantity": 8.0,
+        "reserved_quantity": 2.0,
+        "inventory_quantity": 8.0
+      },
+      {
+        "id": 202,
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "location_id": [
+          8,
+          "WH/Stock"
+        ],
+        "lot_id": [
+          302,
+          "LOT-B"
+        ],
+        "quantity": 5.0,
+        "reserved_quantity": 0.0,
+        "inventory_quantity": 4.0
+      }
+    ],
+    "stock.lot": [
+      {
+        "id": 301,
+        "name": "LOT-A",
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "expiration_date": "2027-01-10"
+      },
+      {
+        "id": 302,
+        "name": "LOT-B",
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "expiration_date": "2026-12-15"
+      }
+    ],
+    "stock.move": [
+      {
+        "id": 401,
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "product_uom_qty": 4.0,
+        "location_id": [
+          8,
+          "WH/Stock"
+        ],
+        "location_dest_id": [
+          9,
+          "Customers"
+        ],
+        "move_line_ids": [
+          501
+        ]
+      },
+      {
+        "id": 402,
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "product_uom_qty": 3.0,
+        "location_id": [
+          8,
+          "WH/Stock"
+        ],
+        "location_dest_id": [
+          9,
+          "Customers"
+        ],
+        "move_line_ids": []
+      },
+      {
+        "id": 403,
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "product_uom_qty": 4.0,
+        "location_id": [
+          8,
+          "WH/Stock"
+        ],
+        "location_dest_id": [
+          9,
+          "Customers"
+        ],
+        "move_line_ids": []
+      }
+    ],
+    "stock.move.line": [
+      {
+        "id": 501,
+        "move_id": [
+          401,
+          "SO-101"
+        ],
+        "product_id": [
+          41,
+          "Sterile valve"
+        ],
+        "quantity": 2.0,
+        "lot_id": [
+          301,
+          "LOT-A"
+        ],
+        "picked": true
+      }
+    ]
+  }
+}
