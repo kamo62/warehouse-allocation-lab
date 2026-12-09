@@ -1,0 +1,8 @@
+[package]
+name = "warehouse-allocation-lab"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline lot-aware order allocation starter using synthetic Odoo-shaped data"
+
+[dependencies]

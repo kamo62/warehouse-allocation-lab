@@ -1,0 +1,10 @@
+Stock corrections:
+  LOT-B 5 -> 4 (INV-COR-01)
+Pinned picks (preserved):
+  SO-101 LOT-A 2
+New allocations:
+  SO-101 LOT-A 2
+  SO-102 LOT-A 3
+  SO-103 LOT-A 1
+Shortages:
+  SO-103 3
